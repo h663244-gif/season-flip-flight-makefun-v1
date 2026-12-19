@@ -1,8 +1,8 @@
 # Season-Flip Flight
 
-![make.fun](https://make.fun/badge/best-flight-game-20261219-1200.svg)
-![rank](https://make.fun/badge/best-flight-game-20261219-1200/h663244-gif/season-flip-flight-makefun-v1/rank.svg)
-![reward](https://make.fun/badge/best-flight-game-20261219-1200/h663244-gif/season-flip-flight-makefun-v1/reward.svg)
+[![make.fun · best-flight-game-20261219-1200](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261219-1200/h663244-gif/season-flip-flight-makefun-v1/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261219-1200/h663244-gif/season-flip-flight-makefun-v1/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
 
 **Every ring you fly through FLIPS the season — 720 sky routes, 48 season rings, 60 island hops!**
 
